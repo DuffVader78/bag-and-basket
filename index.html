@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bag & Basket – Das Discgolf-Kartenspiel</title>
+<meta name="description" content="Bag & Basket: Discgolf am Tisch, mit bayerischen Discs, Karten und zwei Würfeln. Teaser, Trailer und Regelwerk des Prototyps.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="Bag & Basket – Das Discgolf-Kartenspiel">
+<meta property="og:description" content="Discgolf kommt auf den Tisch. Teaser, Trailer und Regelwerk.">
+<meta property="og:image" content="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+/* Layout: eine Spalte, Logo oben, drei Karten für Teaser, Trailer und Regelwerk */
+:root {
+  --forest: #0F1F16; --forest-2: #1E3A2B; --cream: #F3EBDD; --sage: #BFD0BC; --gold: #E2C35A; --ink: #22302A;
+  --display: 'Poppins', 'Arial Black', Arial, sans-serif; --body: 'Nunito Sans', Verdana, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: radial-gradient(ellipse at 50% 0%, var(--forest-2), var(--forest) 60%) fixed; color: var(--cream); font-family: var(--body); min-height: 100vh;
+  padding-block: calc(32px + env(safe-area-inset-top, 0px)) calc(32px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 960px; margin: 0 auto; display: grid; gap: 40px; }
+header { display: grid; justify-items: center; text-align: center; gap: 12px; }
+header img { width: min(60vw, 300px); max-width: 100%; filter: drop-shadow(0 18px 30px rgba(0,0,0,.5)); }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 6vw, 56px); line-height: 1.05; margin: 8px 0 0; text-wrap: balance; }
+.sub { font-family: var(--display); font-weight: 600; color: var(--gold); font-size: clamp(18px, 2.6vw, 24px); margin: 0; }
+.lead { color: var(--sage); font-size: 18px; line-height: 1.5; max-width: 60ch; margin: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+a.card { display: grid; gap: 10px; align-content: start; padding: 24px; border-radius: 16px; background: rgba(243,235,221,.06); border: 1px solid rgba(243,235,221,.22); border-top: 5px solid var(--gold);
+  color: var(--cream); text-decoration: none; transition: transform .2s, background .2s; }
+a.card:hover, a.card:focus-visible { transform: translateY(-3px); background: rgba(243,235,221,.1); outline: none; }
+a.card:focus-visible { box-shadow: 0 0 0 3px var(--gold); }
+.card .k { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--sage); }
+.card h2 { font-family: var(--display); font-weight: 700; font-size: 26px; margin: 0; }
+.card p { margin: 0; color: var(--sage); line-height: 1.45; }
+.card .go { margin-top: 6px; font-weight: 700; color: var(--gold); }
+.facts { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.facts span { font-family: var(--display); font-weight: 600; font-size: 14px; border: 1px solid rgba(243,235,221,.4); padding: 8px 16px; border-radius: 999px; }
+footer { text-align: center; color: var(--sage); font-size: 14px; line-height: 1.6; }
+@media (prefers-reduced-motion: reduce) { a.card { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="logo.png" alt="Bag & Basket Logo: graue Disc mit B&B-Monogramm und Discgolf-Korb">
+    <h1>Bag &amp; Basket</h1>
+    <p class="sub">Das Discgolf-Kartenspiel</p>
+    <p class="lead">Discgolf kommt auf den Tisch: Kurs aus Karten legen, Bag packen, zwei Würfel werfen. Mit Brezn, Wolpertinger und Enzian als Discs, und Gegnern, die nicht nur zuschauen.</p>
+    <div class="facts"><span>1–8 Spieler</span><span>6 oder 9 Bahnen</span><span>Einzel · Double · Solo</span><span>Prototyp</span></div>
+  </header>
+
+  <section class="cards" aria-label="Inhalte">
+    <a class="card" href="teaser.html">
+      <span class="k">1 Minute</span>
+      <h2>Teaser</h2>
+      <p>Kurz und etwas geheimnisvoll. Läuft von selbst, am besten im Vollbild (Taste F).</p>
+      <span class="go">Abspielen →</span>
+    </a>
+    <a class="card" href="trailer.html">
+      <span class="k">2:30 Minuten</span>
+      <h2>Trailer</h2>
+      <p>Die Vorstellung: Welt, Spielgefühl in fünf Schritten, Höhepunkt und Einladung zum Testspiel.</p>
+      <span class="go">Abspielen →</span>
+    </a>
+    <a class="card" href="regelwerk.pdf">
+      <span class="k">PDF · 29 Seiten</span>
+      <h2>Regelwerk</h2>
+      <p>Schnellstart und erweiterte Regeln, mit Beispielen von Flo, Wolpi, Lisl und Babsi. Testversion v0.7.</p>
+      <span class="go">Öffnen →</span>
+    </a>
+  </section>
+
+  <footer>Ein Spiel von Florian Aichinger · Regensburg<br>Entwicklungsstand Oktober 2026 · Regeln können sich noch ändern.</footer>
+</main>
+</body>
+</html>
