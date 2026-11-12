@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Regel-Erklärclip – Bag & Basket</title>
+<meta name="description" content="So wird Bag & Basket gespielt: eine Runde auf dem Einsteigerkurs Dorfwiese, Bahn für Bahn erklärt. Video, 5:46 Minuten, mit Untertiteln.">
+<link rel="icon" href="favicon.png">
+<meta property="og:title" content="Bag & Basket – Regel-Erklärclip">
+<meta property="og:description" content="So wird gespielt: eine Runde auf der Dorfwiese, Bahn für Bahn erklärt.">
+<meta property="og:image" content="regelclip-poster.jpg">
+<meta property="og:type" content="video.other">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+/* Layout: eine Spalte, Zurück-Link, Titel, Video in 16:9, darunter Kapitel-Sprungmarken */
+:root {
+  --forest: #0F1F16; --forest-2: #1E3A2B; --cream: #F3EBDD; --sage: #BFD0BC; --gold: #E2C35A; --ink: #22302A;
+  --display: 'Poppins', 'Arial Black', Arial, sans-serif; --body: 'Nunito Sans', Verdana, sans-serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: radial-gradient(ellipse at 50% 0%, var(--forest-2), var(--forest) 60%) fixed; color: var(--cream); font-family: var(--body); min-height: 100vh;
+  padding-block: calc(24px + env(safe-area-inset-top, 0px)) calc(32px + env(safe-area-inset-bottom, 0px));
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 1100px; margin: 0 auto; display: grid; gap: 24px; }
+a.back { color: var(--gold); font-weight: 700; text-decoration: none; justify-self: start; padding: 6px 0; }
+a.back:hover, a.back:focus-visible { text-decoration: underline; outline: none; }
+h1 { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 5vw, 44px); line-height: 1.1; margin: 0; text-wrap: balance; }
+.lead { color: var(--sage); font-size: 18px; line-height: 1.5; max-width: 70ch; margin: 8px 0 0; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; border-radius: 16px; border: 1px solid rgba(243,235,221,.22); box-shadow: 0 18px 40px rgba(0,0,0,.45); }
+h2 { font-family: var(--display); font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--sage); margin: 0 0 12px; }
+.chapters { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 10px; }
+.chapters button { width: 100%; display: grid; grid-template-columns: auto 1fr; column-gap: 12px; row-gap: 2px; text-align: left; padding: 12px 16px; border-radius: 12px; cursor: pointer;
+  background: rgba(243,235,221,.06); border: 1px solid rgba(243,235,221,.22); color: var(--cream); font: inherit; transition: background .2s, border-color .2s; }
+.chapters button:hover, .chapters button:focus-visible { background: rgba(243,235,221,.12); outline: none; }
+.chapters button:focus-visible { box-shadow: 0 0 0 3px var(--gold); }
+.chapters button.on { border-color: var(--gold); background: rgba(226,195,90,.14); }
+.chapters .t { grid-row: span 2; align-self: center; font-family: var(--display); font-weight: 600; color: var(--gold); font-variant-numeric: tabular-nums; min-width: 3.2ch; }
+.chapters .n { font-family: var(--display); font-weight: 600; font-size: 16px; }
+.chapters .d { color: var(--sage); font-size: 14px; }
+.note, footer { color: var(--sage); font-size: 14px; line-height: 1.6; }
+.note a { color: var(--gold); }
+footer { text-align: center; }
+@media (prefers-reduced-motion: reduce) { .chapters button { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="./">← Bag &amp; Basket</a>
+  <header>
+    <h1>So wird gespielt</h1>
+    <p class="lead">Flo, Wolpi, Lisl und Babsi spielen den Einsteigerkurs Dorfwiese. Auf jeder der neun Bahnen kommt eine Regel dazu. Ohne Ton, mit Untertiteln.</p>
+  </header>
+
+  <video id="clip" controls playsinline preload="metadata" poster="regelclip-poster.jpg" width="1920" height="1080">
+    <source src="regelclip.mp4" type="video/mp4">
+    Dein Browser spielt das Video nicht ab. <a href="regelclip.mp4">Video herunterladen</a>
+  </video>
+
+  <section aria-labelledby="kap">
+    <h2 id="kap">Direkt zu einer Bahn</h2>
+    <ol class="chapters">
+      <li><button type="button" data-t="0"><span class="t">0:00</span><span class="n">Intro</span><span class="d">Ziel, Bags, Disc-Karte</span></button></li>
+      <li><button type="button" data-t="28.8"><span class="t">0:28</span><span class="n">Bahn 1</span><span class="d">Wurf und Putt</span></button></li>
+      <li><button type="button" data-t="81.6"><span class="t">1:21</span><span class="n">Bahn 2</span><span class="d">Rough und Wald</span></button></li>
+      <li><button type="button" data-t="115.2"><span class="t">1:55</span><span class="n">Bahn 3</span><span class="d">Aktionskarten</span></button></li>
+      <li><button type="button" data-t="147.5"><span class="t">2:27</span><span class="n">Bahn 4</span><span class="d">Kurve und schräg anlegen</span></button></li>
+      <li><button type="button" data-t="172.5"><span class="t">2:52</span><span class="n">Bahn 5</span><span class="d">Variation und Hand</span></button></li>
+      <li><button type="button" data-t="199.0"><span class="t">3:19</span><span class="n">Bahn 6</span><span class="d">Wasser und OB</span></button></li>
+      <li><button type="button" data-t="231.3"><span class="t">3:51</span><span class="n">Bahn 7</span><span class="d">Höhe</span></button></li>
+      <li><button type="button" data-t="267.4"><span class="t">4:27</span><span class="n">Bahn 8</span><span class="d">Mando</span></button></li>
+      <li><button type="button" data-t="294.9"><span class="t">4:54</span><span class="n">Bahn 9</span><span class="d">Wind und hoher Korb</span></button></li>
+      <li><button type="button" data-t="330.0"><span class="t">5:30</span><span class="n">Ergebnis</span><span class="d">Endstand</span></button></li>
+    </ol>
+  </section>
+
+  <p class="note">Regelstand: Regelwerk v0.7 mit den Testregeln aus dem Testspiel. Alle Details stehen im <a href="regelwerk.pdf">Regelwerk (PDF)</a>.</p>
+  <footer>Ein Spiel von Florian Aichinger · Regensburg<br>Prototyp · Regeln können sich noch ändern.</footer>
+</main>
+<script>
+// Kapitel-Sprungmarken: Klick springt im Video, das laufende Kapitel wird markiert
+(function () {
+  var v = document.getElementById('clip'), b = [].slice.call(document.querySelectorAll('.chapters button'));
+  b.forEach(function (el) { el.addEventListener('click', function () { v.currentTime = parseFloat(el.dataset.t) + 0.05; v.play(); v.scrollIntoView({ block: 'nearest' }); }); });
+  v.addEventListener('timeupdate', function () {
+    var cur = 0; b.forEach(function (el, i) { if (v.currentTime >= parseFloat(el.dataset.t)) cur = i; });
+    b.forEach(function (el, i) { el.classList.toggle('on', i === cur); });
+  });
+})();
+</script>
+</body>
+</html>
